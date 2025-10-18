@@ -1,0 +1,10 @@
+<h1>Listado de libros</h1>
+<ul>
+  {% for libro in libros %}
+    <li><a href="{% url 'detalle' libro.pk %}">{{ libro.titulo }}</a></li>
+  {% endfor %}
+</ul>
+
+<h1>{{ libro.titulo }}</h1>
+<p><strong>Autor:</strong> {{ libro.autor }}</p>
+<p><strong>Año:</strong> {{ libro.anio }}</p>
